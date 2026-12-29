@@ -5,9 +5,9 @@
   <p><strong>Mobile-first anime bartender gacha drinking game PWA — built for one phone in the middle of the table.</strong></p>
 
   <p>
+    <a href="https://kampai-rosy.vercel.app"><img alt="Play Live" src="https://img.shields.io/badge/▶%20PLAY%20LIVE-kampai--rosy.vercel.app-10b981?style=for-the-badge" /></a>
     <img alt="Version" src="https://img.shields.io/badge/version-v1.0.0%20BETA-38bdf8?style=for-the-badge" />
     <img alt="PWA" src="https://img.shields.io/badge/PWA-Mobile--First-a3e635?style=for-the-badge" />
-    <img alt="React + TypeScript" src="https://img.shields.io/badge/React%2019%20%2B%20TypeScript-Vite%206-c084fc?style=for-the-badge" />
     <img alt="Modes" src="https://img.shields.io/badge/Modes-16%2B%20%26%2018%2B-fbbf24?style=for-the-badge" />
   </p>
 </div>
@@ -60,37 +60,13 @@ Pick your bartender before opening the bar — each has **6 live expressive anim
 
 ---
 
-## Quick Start
+## Play Now
 
-### Prerequisites
-- **Node.js** 20+ and **npm**
+Open **[kampai-rosy.vercel.app](https://kampai-rosy.vercel.app)** on your phone and place it in the middle of the table.
 
-### Install & Run
-```bash
-git clone https://github.com/Mini2023/KAMPAI.git
-cd KAMPAI
-npm install
-
-# Start development server (accessible on local network)
-npm run dev
-
-# Or build & preview the production PWA bundle
-npm run build
-npm run preview
-```
-
-### Playing on Your Phone (Same Wi-Fi)
-Run `npm run preview` and open the printed **Network** URL (e.g. `http://<your-pc-ip>:4173/`) on your phone.
-*(If your Linux firewall like `ufw` is active, allow LAN access to port `4173` first. For full standalone "Add to Home Screen" PWA offline install, serve `dist/` over HTTPS.)*
-
-### Scripts
-| Command | Description |
-| :--- | :--- |
-| `npm run dev` | Start Vite dev server with `--host` |
-| `npm run build` | Strict TypeScript check + production Vite bundle (`dist/`) |
-| `npm run preview` | Preview the production build with `--host` |
-| `npm test` | Run Vitest suite (mixology, 16+ enforcement, punishments, shopping list, audio) |
-| `npm run typecheck` | Run strict `tsc --noEmit` |
+**Install as a Full-Screen App (PWA):**
+- **iOS (Safari):** Tap **Share** → **Add to Home Screen**
+- **Android (Chrome):** Tap the browser menu (`⋮`) → **Add to Home screen** / **Install app**
 
 ---
 
