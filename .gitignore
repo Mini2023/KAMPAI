@@ -1,0 +1,18 @@
+# Dependencies & Build
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Raw un-cutout art backups (optimized transparent sprites live in public/assets/)
+originals_backup/
+
+# Environment & Local Files
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

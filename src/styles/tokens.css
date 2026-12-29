@@ -1,0 +1,262 @@
+/* ==========================================================================
+   KAMPAI! — Design Tokens & Per-Bartender Neon Izakaya Themes
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Progressive enhancement for perceptual gradient interpolation (never in oklch for neutrals) */
+  --in-oklab: ;
+
+  /* Typography (include Noto Sans JP in display, sans & mono so CJK never renders tofu) */
+  --font-display: 'Chakra Petch', 'Outfit', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Outfit', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Noto Sans JP', monospace;
+
+  /* Core Dark-Mode Izakaya Surfaces */
+  --bg-void: #04060d;
+  --bg-base: #080c18;
+  --bg-surface: #11162a;
+  --bg-surface-elevated: #18203c;
+  --bg-glass: rgb(14 19 37 / 0.8);
+  --bg-glass-strong: rgb(10 14 29 / 0.93);
+
+  /* Ink & Borders (WCAG AA 4.5:1+ verified on dark surfaces) */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: rgb(255 255 255 / 0.14);
+  --border-strong: rgb(255 255 255 / 0.28);
+
+  /* Bar Counter Wood Palette */
+  --wood-highlight: #6f4228;
+  --wood-top: #422617;
+  --wood-mid: #2a170e;
+  --wood-deep: #190d07;
+
+  /* Default Bartender Theme (Aoi — Cool Ocean Craft) */
+  --bt-accent: #38bdf8;
+  --bt-accent-soft: #e0f2fe;
+  --bt-secondary: #0284c7;
+  --bt-glow: rgb(56 189 248 / 0.52);
+  --bt-glow-strong: rgb(56 189 248 / 0.82);
+  --bt-bg-top: #071426;
+  --bt-bg-bottom: #050914;
+  --bt-surface-tint: color-mix(in oklab, #38bdf8 13%, #0c1428);
+  --bt-surface-border: color-mix(in oklab, #38bdf8 46%, #1e293b);
+  --bt-btn-start: #38bdf8;
+  --bt-btn-end: #7dd3fc;
+  --bt-btn-text: #041322;
+  --bt-ambient-orb-1: rgb(56 189 248 / 0.22);
+  --bt-ambient-orb-2: rgb(14 165 233 / 0.16);
+
+  /* Rarity System (High Contrast WCAG 4.5:1+ text pairs) */
+  --rarity-3: #38bdf8;
+  --rarity-3-text: #bae6fd;
+  --rarity-3-ink: #04182b;
+  --rarity-3-bg: color-mix(in oklab, #38bdf8 15%, #0a1426);
+  --rarity-3-border: color-mix(in oklab, #38bdf8 62%, #0f172a);
+  --rarity-3-glow: rgb(56 189 248 / 0.45);
+
+  --rarity-4: #d946ef;
+  --rarity-4-text: #f5d0fe;
+  --rarity-4-ink: #240529;
+  --rarity-4-bg: color-mix(in oklab, #d946ef 16%, #160a24);
+  --rarity-4-border: color-mix(in oklab, #d946ef 68%, #1e1030);
+  --rarity-4-glow: rgb(217 70 239 / 0.52);
+
+  --rarity-5: #fbbf24;
+  --rarity-5-text: #fef08a;
+  --rarity-5-ink: #211402;
+  --rarity-5-bg: color-mix(in oklab, #fbbf24 16%, #1a1105);
+  --rarity-5-border: #fbbf24;
+  --rarity-5-glow: rgb(251 191 36 / 0.65);
+  --rarity-5-foil: linear-gradient(
+    125deg var(--in-oklab),
+    #fbbf24 0%,
+    #fef08a 18%,
+    #f472b6 44%,
+    #38bdf8 70%,
+    #fde047 88%,
+    #f59e0b 100%
+  );
+
+  /* Semantic Action Tokens (High Contrast on every gradient stop) */
+  --action-drink-start: #10b981;
+  --action-drink-end: #34d399;
+  --action-drink-text: #031a12;
+  --action-drink-glow: rgb(16 185 129 / 0.48);
+
+  --action-refuse-start: #be123c;
+  --action-refuse-end: #e11d48;
+  --action-refuse-text: #ffffff;
+  --action-refuse-glow: rgb(225 29 72 / 0.52);
+
+  --action-warn: #f59e0b;
+  --action-warn-text: #1c1002;
+  --stamp-crimson: #dc2626;
+  --stamp-gold: #f59e0b;
+
+  /* Izakaya Receipt Paper Palette */
+  --receipt-paper: #f6f1e6;
+  --receipt-paper-edge: #e9e0ce;
+  --receipt-ink: #1a1816;
+  --receipt-ink-muted: #524b43;
+  --receipt-rule: #b8aa96;
+
+  /* Geometry, Safe Areas & Elevation */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 9999px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  --shadow-card:
+    0 18px 40px rgb(0 0 0 / 0.55),
+    0 2px 10px rgb(0 0 0 / 0.35),
+    inset 0 1px 0 rgb(255 255 255 / 0.14);
+  --shadow-button:
+    0 8px 22px rgb(0 0 0 / 0.45),
+    inset 0 1px 0 rgb(255 255 255 / 0.32);
+
+  --z-bg: 0;
+  --z-stage: 10;
+  --z-hud: 20;
+  --z-card: 30;
+  --z-overlay: 50;
+  --z-stamp: 60;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+  :root {
+    --in-oklab: in oklab;
+  }
+}
+
+/* ==========================================================================
+   Per-Bartender Theme Overrides
+   ========================================================================== */
+
+[data-bartender='aoi'] {
+  --bt-accent: #38bdf8;
+  --bt-accent-soft: #e0f2fe;
+  --bt-secondary: #0284c7;
+  --bt-glow: rgb(56 189 248 / 0.55);
+  --bt-glow-strong: rgb(56 189 248 / 0.85);
+  --bt-bg-top: #071426;
+  --bt-bg-bottom: #050914;
+  --bt-surface-tint: color-mix(in oklab, #38bdf8 13%, #0c1428);
+  --bt-surface-border: color-mix(in oklab, #38bdf8 48%, #1e293b);
+  --bt-btn-start: #38bdf8;
+  --bt-btn-end: #7dd3fc;
+  --bt-btn-text: #041322;
+  --bt-ambient-orb-1: rgb(56 189 248 / 0.24);
+  --bt-ambient-orb-2: rgb(224 242 254 / 0.14);
+}
+
+[data-bartender='vexy'] {
+  --bt-accent: #a3e635;
+  --bt-accent-soft: #ecfccb;
+  --bt-secondary: #f43f8e;
+  --bt-glow: rgb(163 230 53 / 0.52);
+  --bt-glow-strong: rgb(244 63 142 / 0.78);
+  --bt-bg-top: #150a24;
+  --bt-bg-bottom: #080912;
+  --bt-surface-tint: color-mix(in oklab, #a3e635 11%, #170d26);
+  --bt-surface-border: color-mix(in oklab, #a3e635 45%, #3b1745);
+  --bt-btn-start: #a3e635;
+  --bt-btn-end: #bef264;
+  --bt-btn-text: #0d1603;
+  --bt-ambient-orb-1: rgb(163 230 53 / 0.2);
+  --bt-ambient-orb-2: rgb(244 63 142 / 0.24);
+}
+
+[data-bartender='nyx'] {
+  --bt-accent: #c084fc;
+  --bt-accent-soft: #f3e8ff;
+  --bt-secondary: #f43f5e;
+  --bt-glow: rgb(192 132 252 / 0.56);
+  --bt-glow-strong: rgb(168 85 247 / 0.85);
+  --bt-bg-top: #170924;
+  --bt-bg-bottom: #07050d;
+  --bt-surface-tint: color-mix(in oklab, #c084fc 14%, #150b21);
+  --bt-surface-border: color-mix(in oklab, #a855f7 52%, #291338);
+  --bt-btn-start: #c084fc;
+  --bt-btn-end: #d8b4fe;
+  --bt-btn-text: #160426;
+  --bt-ambient-orb-1: rgb(168 85 247 / 0.26);
+  --bt-ambient-orb-2: rgb(244 63 94 / 0.2);
+}
+
+/* ==========================================================================
+   Forced Colors Mode (Windows High Contrast) Fallbacks
+   ========================================================================== */
+
+@media (forced-colors: active) {
+  :root,
+  [data-bartender='aoi'],
+  [data-bartender='vexy'],
+  [data-bartender='nyx'] {
+    --bg-void: Canvas;
+    --bg-base: Canvas;
+    --bg-surface: Canvas;
+    --bg-surface-elevated: Canvas;
+    --bg-glass: Canvas;
+    --bg-glass-strong: Canvas;
+
+    --text-primary: CanvasText;
+    --text-secondary: CanvasText;
+    --text-muted: GrayText;
+    --border-subtle: CanvasText;
+    --border-strong: Highlight;
+
+    --bt-accent: Highlight;
+    --bt-accent-soft: CanvasText;
+    --bt-secondary: Highlight;
+    --bt-glow: transparent;
+    --bt-glow-strong: transparent;
+    --bt-bg-top: Canvas;
+    --bt-bg-bottom: Canvas;
+    --bt-surface-tint: Canvas;
+    --bt-surface-border: Highlight;
+    --bt-btn-start: ButtonFace;
+    --bt-btn-end: ButtonFace;
+    --bt-btn-text: ButtonText;
+
+    --rarity-3: Highlight;
+    --rarity-3-text: CanvasText;
+    --rarity-3-ink: ButtonText;
+    --rarity-3-bg: Canvas;
+    --rarity-3-border: Highlight;
+    --rarity-4: Highlight;
+    --rarity-4-text: CanvasText;
+    --rarity-4-ink: ButtonText;
+    --rarity-4-bg: Canvas;
+    --rarity-4-border: Highlight;
+    --rarity-5: Highlight;
+    --rarity-5-text: CanvasText;
+    --rarity-5-ink: ButtonText;
+    --rarity-5-bg: Canvas;
+    --rarity-5-border: Highlight;
+
+    --action-drink-start: ButtonFace;
+    --action-drink-end: ButtonFace;
+    --action-drink-text: ButtonText;
+    --action-refuse-start: ButtonFace;
+    --action-refuse-end: ButtonFace;
+    --action-refuse-text: ButtonText;
+
+    --receipt-paper: Canvas;
+    --receipt-paper-edge: Canvas;
+    --receipt-ink: CanvasText;
+    --receipt-ink-muted: GrayText;
+    --receipt-rule: CanvasText;
+  }
+}

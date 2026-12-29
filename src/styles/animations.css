@@ -1,0 +1,415 @@
+/* ==========================================================================
+   KAMPAI! — Anime FX Keyframes, @starting-style Entries & 3D Coaster Flip
+   ========================================================================== */
+
+/* 1. Bartender Alive Breathing */
+@keyframes bartender-breathe {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0) scale(1.012);
+  }
+}
+
+/* 2. Energetic Cocktail-Shaker Mixing Bounce */
+@keyframes bartender-shake {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  15% {
+    transform: translate3d(-5px, -11px, 0) rotate(-2.4deg) scale(1.025);
+  }
+  30% {
+    transform: translate3d(4px, 3px, 0) rotate(2deg) scale(0.99);
+  }
+  45% {
+    transform: translate3d(-4px, -12px, 0) rotate(-2.2deg) scale(1.03);
+  }
+  60% {
+    transform: translate3d(5px, 2px, 0) rotate(2.4deg) scale(0.99);
+  }
+  75% {
+    transform: translate3d(-3px, -9px, 0) rotate(-1.6deg) scale(1.02);
+  }
+  90% {
+    transform: translate3d(2px, 1px, 0) rotate(1deg) scale(1);
+  }
+}
+
+/* 3. Crisp Anime Pose Swap Pop-In */
+@keyframes bartender-pop {
+  0% {
+    opacity: 0.45;
+    transform: translate3d(0, 10px, 0) scale(0.93);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -3px, 0) scale(1.028);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* 4. Manga Speedlines Rotating Burst */
+@keyframes speedlines-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* 5. 5★ SSR Prismatic Foil Shimmer Sweep */
+@keyframes ssr-foil {
+  0% {
+    transform: translate3d(-120%, -12%, 0) skewX(-22deg);
+    opacity: 0.15;
+  }
+  35% {
+    opacity: 0.72;
+  }
+  65% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(220%, 12%, 0) skewX(-22deg);
+    opacity: 0.15;
+  }
+}
+
+/* 6. Dramatic Kanji Stamp Slam (拒否!! / 極上!! / 乾杯!!) */
+@keyframes stamp-slam {
+  0% {
+    opacity: 0;
+    transform: scale(2.65) rotate(-18deg) translate3d(0, -14px, 0);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(0.92) rotate(-8deg) translate3d(0, 2px, 0);
+  }
+  78% {
+    opacity: 1;
+    transform: scale(1.05) rotate(-11deg) translate3d(0, -1px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-10deg) translate3d(0, 0, 0);
+  }
+}
+
+/* 7. Fake-Out 3★ -> 5★ Shatter Impact Shake (single crisp impact, no strobe) */
+@keyframes fakeout-crack {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: brightness(1);
+  }
+  18% {
+    transform: translate3d(-10px, 5px, 0) rotate(-1.5deg) scale(1.04);
+    filter: brightness(1.45);
+  }
+  36% {
+    transform: translate3d(10px, -6px, 0) rotate(1.5deg) scale(1.05);
+    filter: brightness(1.25);
+  }
+  55% {
+    transform: translate3d(-7px, 4px, 0) rotate(-1deg) scale(1.02);
+    filter: brightness(1.1);
+  }
+  76% {
+    transform: translate3d(4px, -2px, 0) rotate(0.5deg) scale(1.01);
+    filter: brightness(1.04);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    filter: brightness(1);
+  }
+}
+
+/* 8. Gacha Meteor Orb Pulse & Burst */
+@keyframes gacha-meteor {
+  0% {
+    transform: scale(0.62) rotate(0deg);
+    opacity: 0.7;
+  }
+  45% {
+    transform: scale(1.14) rotate(140deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(0.94) rotate(260deg);
+    opacity: 0.96;
+  }
+  100% {
+    transform: scale(1.26) rotate(360deg);
+    opacity: 1;
+  }
+}
+
+/* 9. Card Rise Entrance */
+@keyframes card-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, -3px, 0) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Supporting Anime Micro-Keyframes */
+@keyframes orb-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes star-burst-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.25) rotate(-32deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.24) rotate(8deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes bubble-pop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes float-sparkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translate3d(0, 0, 0) scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translate3d(0, -10px, 0) scale(1.15);
+  }
+}
+
+@keyframes fakeout-shard-left {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-90px, -44px, 0) rotate(-26deg) scale(0.7);
+  }
+}
+
+@keyframes fakeout-shard-right {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(90px, 40px, 0) rotate(24deg) scale(0.7);
+  }
+}
+
+/* ==========================================================================
+   Utility Motion Classes (Opt-In for Spatial Motion via prefers-reduced-motion)
+   ========================================================================== */
+
+.anim-breathe {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: bartender-breathe 4.2s ease-in-out infinite;
+  }
+}
+
+.anim-shake {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: bartender-shake 0.56s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  }
+}
+
+.anim-bartender-pop {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: bartender-pop 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+.anim-speedlines {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: speedlines-spin 22s linear infinite;
+  }
+}
+
+.anim-stamp-slam {
+  opacity: 1;
+  transform: rotate(-10deg);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: stamp-slam 0.42s cubic-bezier(0.18, 0.89, 0.32, 1.24) both;
+  }
+}
+
+.anim-fakeout-crack {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fakeout-crack 0.65s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  }
+}
+
+.anim-gacha-meteor {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: gacha-meteor 1.15s ease-in-out infinite;
+  }
+}
+
+.anim-card-rise {
+  opacity: 1;
+  transition: opacity 0.25s ease-out, transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: card-rise 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+    @starting-style {
+      opacity: 0;
+      transform: translate3d(0, 24px, 0) scale(0.96);
+    }
+  }
+}
+
+.anim-bubble-pop {
+  opacity: 1;
+  transition: opacity 0.2s ease-out;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: bubble-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+/* ==========================================================================
+   3D Anime Coaster Flip System
+   ========================================================================== */
+
+.coaster-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  perspective: 1000px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.coaster-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.64s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.coaster-card.is-flipped .coaster-inner,
+.coaster-card[data-flipped='true'] .coaster-inner,
+.coaster-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.coaster-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.coaster-front {
+  transform: rotateY(0deg);
+}
+
+.coaster-back {
+  transform: rotateY(180deg);
+}
+
+/* Soften spatial flip under reduced motion into a clean fade-swap */
+@media (prefers-reduced-motion: reduce) {
+  .coaster-inner {
+    transition: opacity 0.18s ease-out;
+    transform-style: flat;
+  }
+
+  .coaster-card.is-flipped .coaster-inner,
+  .coaster-card[data-flipped='true'] .coaster-inner,
+  .coaster-inner.is-flipped {
+    transform: none;
+  }
+
+  .coaster-back {
+    transform: none;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease-out;
+  }
+
+  .coaster-card.is-flipped .coaster-front,
+  .coaster-card[data-flipped='true'] .coaster-front,
+  .coaster-inner.is-flipped .coaster-front {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .coaster-card.is-flipped .coaster-back,
+  .coaster-card[data-flipped='true'] .coaster-back,
+  .coaster-inner.is-flipped .coaster-back {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .anim-card-rise,
+  .anim-bubble-pop {
+    transition-duration: 0.12s;
+  }
+}

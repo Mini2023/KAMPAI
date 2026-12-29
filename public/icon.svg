@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#26174d"/>
+      <stop offset="55%" stop-color="#110d24"/>
+      <stop offset="100%" stop-color="#070811"/>
+    </radialGradient>
+    <linearGradient id="liq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe26a"/>
+      <stop offset="50%" stop-color="#ff4fd8"/>
+      <stop offset="100%" stop-color="#38e8ff"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60efff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff66c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Star burst behind glass -->
+  <path d="M256 48 L272 128 L338 82 L294 148 L374 166 L296 184 L336 246 L272 204 L256 284 L240 204 L176 246 L216 184 L138 166 L218 148 L174 82 L240 128 Z" fill="#ffd859" opacity="0.22"/>
+  <!-- Cocktail glass -->
+  <path d="M126 144 H386 L276 296 V406 H342 C352 406 358 414 358 424 C358 434 350 440 340 440 H172 C162 440 154 434 154 424 C154 414 160 406 170 406 H236 V296 Z" fill="none" stroke="url(#rim)" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Liquid fill -->
+  <path d="M164 180 H348 L256 296 Z" fill="url(#liq)"/>
+  <!-- Sparkles -->
+  <path d="M372 96 L382 122 L408 132 L382 142 L372 168 L362 142 L336 132 L362 122 Z" fill="#ffe26a"/>
+  <path d="M132 104 L138 120 L154 126 L138 132 L132 148 L126 132 L110 126 L126 120 Z" fill="#38e8ff"/>
+  <circle cx="290" cy="216" r="10" fill="#ffffff" opacity="0.85"/>
+  <circle cx="242" cy="242" r="7" fill="#ffffff" opacity="0.7"/>
+</svg>
